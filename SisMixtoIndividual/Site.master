@@ -1,0 +1,73 @@
+﻿<%@ Master Language="VB" AutoEventWireup="false" CodeBehind="Site.master.vb" Inherits="SisMixtoIndividual.Site" %>
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en">
+<head runat="server">
+    <title></title>
+    <link href="~/Styles/Site.css" rel="stylesheet" type="text/css" />
+    <asp:ContentPlaceHolder ID="HeadContent" runat="server">
+    </asp:ContentPlaceHolder>
+    <style type="text/css">
+        .style2
+        {
+            color: #FFFFCC;
+        }
+        .style4
+        {
+            width: 177%;
+        }
+        .style5
+        {
+            color: #FFFFCC;
+            font-size: medium;
+        }
+    </style>
+</head>
+<body>
+    <form runat="server">
+    <div class="page">
+        <div class="header">
+            <div class="title">
+                <h1>
+                    <table class="style4">
+                        <tr>
+                            <td rowspan="2" style="text-align: center">
+                    <asp:Image ID="Image1" runat="server" Height="94px" 
+                        ImageUrl="~/Imagenes/bluesquarebg.png" Width="92px" />
+                            </td>
+                            <td>
+                                SIS.MIX.</td>
+                        </tr>
+                        <tr>
+                            <td class="style5">
+                                SISTEMA MIXTO CALCULO INDIVIDUAL</td>
+                        </tr>
+                    </table>
+                </h1>
+                <span class="style2">&nbsp;</span></div>
+            
+            <div class="clear hideSkiplink">
+                <asp:Menu ID="NavigationMenu" runat="server" CssClass="menu" EnableViewState="false" IncludeStyleBlock="false" Orientation="Horizontal">
+                    <Items>
+                        <asp:MenuItem NavigateUrl="~/Default.aspx" Text="Home"/>
+                        <asp:MenuItem NavigateUrl="~/CalculoSeparado/CalculoIndividual.aspx" 
+                            Text="Calculo Individual" Value="Calculo Individual"></asp:MenuItem>
+                        <asp:MenuItem NavigateUrl="~/FondoGeneral/FondoGeneral.aspx" Text="Fondo General" Value="Fondo General"></asp:MenuItem>
+        
+                    </Items>
+                </asp:Menu>
+            </div>
+        </div>
+        <div class="main">
+            <asp:ContentPlaceHolder ID="MainContent" runat="server"/>
+        </div>
+        <div class="clear">
+            Dirección Nacional de Innovación<br />
+            2015 AAAC</div>
+    </div>
+    <div class="footer">
+        
+    </div>
+    </form>
+</body>
+</html>
